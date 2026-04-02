@@ -1,0 +1,4 @@
+PyQt6
+pyaudio
+baidu-aip
+python-Levenshtein
